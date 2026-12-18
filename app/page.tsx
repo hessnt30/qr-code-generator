@@ -39,7 +39,7 @@ export default function Home() {
         <form onSubmit={(e) => onSubmit(e)} className="flex gap-2">
           <input
             type="text"
-            className="border border-gray-400 rounded px-2 py-1 focus:ring-2 focus:ring-blue-300 ring-offset-2"
+            className="border border-gray-300 rounded px-2 py-1 focus:ring-2 focus:ring-blue-300 ring-offset-2"
             placeholder="https://example.com..."
             value={url}
             onChange={(e) => setUrl(e.target.value)}

@@ -10,14 +10,6 @@ export default function Footer() {
           href={"https://www.npmjs.com/package/qrcode-generator"}
         >
           qrcode-generator
-        </Link>{" "}
-        by
-        <Link
-          className="font-semibold underline"
-          href={"https://www.npmjs.com/~kazuhikoarase"}
-        >
-          {" "}
-          kazuhikoarase
         </Link>
       </p>
     </footer>
