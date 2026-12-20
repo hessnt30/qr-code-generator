@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="mt-auto flex items-center w-full justify-center mb-8">
+    <footer className="pt-8 flex items-center w-full justify-center pb-8 bg-transparent border-t border-gray-200">
       <p className="text-xs">
         Implemented using{" "}
         <Link

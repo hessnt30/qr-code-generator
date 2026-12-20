@@ -30,7 +30,7 @@ export default function Home() {
   });
 
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans h-full">
+    <div className="flex flex-col flex-1 items-center justify-center bg-transparent font-sans h-full">
       <main>
         <Script type="text/javascript" src="qrcode.js"></Script>
         <div className="flex items-center justify-center">
